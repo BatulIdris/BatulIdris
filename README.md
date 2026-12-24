@@ -6,6 +6,10 @@ I'm a Computer Science senior in the Honors College at George Mason University (
 
 **[7 Ingredients](https://batulidris.github.io/7-ingredients/)**: every day, one new dish, only seven ingredients. It plans the shopping and tracks a calorie goal. Built with React and AI assistance. [See the code](https://github.com/BatulIdris/7-ingredients)
 
+## Class projects
+
+I've also built an event finder app (with a partner), a poker dice game, an ASL quiz app, and a command-line task manager for Linux. These were for classes, so the code isn't public. I'm happy to walk you through any of them, or share code where my class rules allow. Just ask.
+
 ## Working with people
 
 - Leading a team of 4 on a client-sponsored capstone, working directly with the client on requirements
